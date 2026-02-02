@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --dune-bg: #1a1612;
+  --dune-surface: #252019;
+  --dune-border: #3d3429;
+  --dune-text: #f2ede6;
+  --dune-muted: #a89b8a;
+  --accent: #c4a884;
+  --accent-hover: #d4c2a8;
+}
+
+body {
+  background: var(--dune-bg);
+  color: var(--dune-text);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
